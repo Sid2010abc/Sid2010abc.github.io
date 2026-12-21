@@ -69,7 +69,7 @@
 
         #sidebar::-webkit-scrollbar-thumb {
             background: #2a1f1a;
-            border-radius: 3px;
+            border-radius:0;
         }
 
         .brand {
@@ -107,7 +107,7 @@
         .section {
             margin-bottom: 14px;
             border: 1px solid var(--line);
-            border-radius: 10px;
+            border-radius:0;
             padding: 12px 14px;
             background: rgba(255, 255, 255, 0.015);
         }
@@ -158,7 +158,7 @@
             flex: 1;
             height: 3px;
             background: #2a2019;
-            border-radius: 2px;
+            border-radius:0;
             outline: none;
             margin: 0 8px;
         }
@@ -180,7 +180,7 @@
             color: var(--text);
             font-size: 11.5px;
             padding: 7px 8px;
-            border-radius: 6px;
+            border-radius:0;
             width: 100%;
         }
 
@@ -189,7 +189,7 @@
             font-weight: 600;
             font-size: 12px;
             letter-spacing: 0.02em;
-            border-radius: 7px;
+            border-radius:0;
             border: 1px solid var(--line);
             padding: 9px 10px;
             cursor: pointer;
@@ -302,7 +302,7 @@
         .legend-row .sw {
             width: 10px;
             height: 10px;
-            border-radius: 3px;
+            border-radius:0;
             flex: 0 0 auto;
         }
 
@@ -340,7 +340,7 @@
             background: rgba(10, 8, 8, 0.78);
             backdrop-filter: blur(6px);
             border: 1px solid var(--line);
-            border-radius: 9px;
+            border-radius:0;
             padding: 8px 12px;
             font-family: 'Space Mono', monospace;
             font-size: 11.5px;
@@ -376,7 +376,7 @@
             background: rgba(10, 8, 8, 0.78);
             backdrop-filter: blur(6px);
             border: 1px solid var(--line);
-            border-radius: 9px;
+            border-radius:0;
             padding: 8px 12px;
             pointer-events: auto;
         }
@@ -389,7 +389,7 @@
             background: rgba(10, 8, 8, 0.85);
             backdrop-filter: blur(6px);
             border: 1px solid var(--line);
-            border-radius: 12px;
+            border-radius:0;
             padding: 12px 14px;
             z-index: 5;
             transition: opacity .2s ease;
@@ -423,7 +423,7 @@
             background: rgba(10, 8, 8, 0.85);
             backdrop-filter: blur(6px);
             border: 1px solid var(--line);
-            border-radius: 12px;
+            border-radius:0;
             padding: 12px 14px;
             z-index: 5;
         }
@@ -886,7 +886,7 @@
         function drawBaseMount() {
             ctx.save();
             ctx.fillStyle = '#1c1712'; ctx.strokeStyle = 'rgba(255,255,255,0.2)'; ctx.lineWidth = 1.5;
-            ctx.beginPath(); ctx.roundRect(base.x - 22, base.y - 14, 44, 28, 6); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.roundRect(base.x - 22, base.y - 14, 44, 28, 0); ctx.fill(); ctx.stroke();
             ctx.restore();
         }
 

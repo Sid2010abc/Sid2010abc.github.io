@@ -19,7 +19,7 @@
       <div class="wrap">
         <a href="../index.html" class="brand">
           <span class="chip">SM</span>
-          <span>Sidhant Maloo<small>Aspiring Engineer</small></span>
+          <span>Sidhant Maloo<small>Aspiring Data Scientist</small></span>
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
         <nav class="primary-nav">
@@ -51,9 +51,9 @@
       <section class="tight" style="padding-top:56px;">
         <div class="wrap">
           <span class="eyebrow">Projects / Simulations</span>
-          <h1>Models &amp; virtual testing</h1>
-          <p class="lede">Where I prototype control logic and test edge cases before anything touches real hardware. Any
-            code discussed here can be accessed from my github repositories. (Github/sid2010abc)</p>
+          <h1>Models, algorithms &amp; simulations</h1>
+          <p class="lede">Models I build from scratch and the interactive tools I use to test how they behave, starting with
+            machine learning and algorithms. Code is on my GitHub (github.com/sid2010abc).</p>
         </div>
       </section>
 
@@ -73,14 +73,40 @@
                   </div>
                   <h3>Python AI Stock Analysis</h3>
                   <p>A machine learning model that scores a stock's potential from multiple
-                    criteria. In parallel, writing up a research paper on SVR vs. RF model
-                    effectiveness on volatile, noisy datasets — see
+                    criteria, plus a completed research paper on SVR vs. RF model
+                    effectiveness on volatile, noisy datasets. See
                     <a href="research.html"><u>Research</u></a>.
                   </p>
                   <div class="status"><span class="status-dot live"></span>Completed</div>
                 </div>
               </a>
             </article>
+
+            <a href="Simulations/SynapseLab.html" class="project-card">
+              <!-- ADD IMAGE: screenshot or GIF of the network diagram / activation pattern -->
+              <div class="thumb"><img src="sim_imgs/Synapse.png"></div>
+              <div class="body">
+                <div class="tag-row">
+                  <span class="tag">Machine Learning</span>
+                </div>
+                <h3>Synapse Lab</h3>
+                <p>A neural network written from scratch in JavaScript and trained with backpropagation. Draw a digit and watch it flow through the layers, then change the architecture and training settings live to see how accuracy responds.</p>
+                <div class="status"><span class="status-dot live"></span>Completed</div>
+              </div>
+            </a>
+
+            <a href="Simulations/PathfinderLab.html" class="project-card">
+              <!-- ADD IMAGE: screenshot of the grid/graph with the found path highlighted -->
+              <div class="thumb"><img src="sim_imgs/Pathfinder.png"></div>
+              <div class="body">
+                <div class="tag-row">
+                  <span class="tag">Algorithms</span>
+                </div>
+                <h3>Pathfinder Lab</h3>
+                <p>Draw your own map, drop a start and goal anywhere, and watch six classic search algorithms (BFS, Dijkstra, A*, and more) explore it in real time, so their differences in cost and coverage become visible.</p>
+                <div class="status"><span class="status-dot live"></span>Completed</div>
+              </div>
+            </a>
 
             <a href="Simulations/CircuitLab.html" class="project-card">
               <!-- ADD IMAGE: capture a screenshot or short screen-recording (converted to GIF) of the circuit sim running, showing the schematic and/or waveform output -->
@@ -117,26 +143,12 @@
               <div class="thumb"><img src="sim_imgs/IKLab.png"></div>
               <div class="body">
                 <div class="tag-row">
-                  <span class="tag">Simulation</span>
+                  <span class="tag">Numerical Methods</span>
                 </div>
                 <h3>IK Lab</h3>
                 <p>Drag a target and watch four real IK solvers (FABRIK, CCD, Jacobian Transpose, Jacobian DLS) chase it
                   simultaneously as ghost overlays, with a live tracking-error chart comparing convergence — the same
-                  math and tradeoffs a robot arm controller has to deal with.</p>
-                <div class="status"><span class="status-dot live"></span>Completed</div>
-              </div>
-            </a>
-
-            <a href="Simulations/PathfinderLab.html" class="project-card">
-              <!-- ADD IMAGE: screenshot of the grid/graph with the found path highlighted -->
-              <div class="thumb"><img src="sim_imgs/Pathfinder.png"></div>
-              <div class="body">
-                <div class="tag-row">
-                  <span class="tag">Simulation</span>
-                </div>
-                <h3>Pathfinder Lab</h3>
-                <p>Draw your own map, drop a start and goal anywhere, and watch six classic search algorithms (BFS,
-                  Dijkstra, A*, etc.) race through it in real time.</p>
+                  numerical tradeoffs a robot arm controller has to deal with.</p>
                 <div class="status"><span class="status-dot live"></span>Completed</div>
               </div>
             </a>
@@ -156,33 +168,18 @@
               </div>
             </a>
 
-            <a href="Simulations/SynapseLab.html" class="project-card">
-              <!-- ADD IMAGE: screenshot or GIF of the network diagram / activation pattern -->
-              <div class="thumb"><img src="sim_imgs/Synapse.png"></div>
-              <div class="body">
-                <div class="tag-row">
-                  <span class="tag">Simulation</span>
-                </div>
-                <h3>Synapse Lab</h3>
-                <p>Draw a digit by hand and watch it flow through a real backprop-trained network, with the architecture
-                  reshapeable live.</p>
-                <div class="status"><span class="status-dot live"></span>Completed</div>
-              </div>
-            </a>
+
             <article class="project-card">
-              <!-- ADD IMAGE: screenshot of the Qiskit demonstration or Python visualization -->
               <div class="thumb"><img src="sim_imgs/QiskitDemo.png"></div>
               <div class="body">
                 <div class="tag-row">
                   <span class="tag">Quantum Computing</span>
-                  <span class="tag copper">Python & Qiskit</span>
+                  <span class="tag copper">Python &amp; Qiskit</span>
                 </div>
                 <h3>Interactive Qiskit Demonstration</h3>
-                <p>Developed a Python script using Qiskit to demonstrate the fundamentals of
-                  quantum computing for the Leggee Elementary Coding Club. The project combined
-                  programming, computation, and physics while helping me explore how unfamiliar
-                  computational systems can be understood by making their underlying concepts
-                  interactive and accessible.</p>
+                <p>A Python script using Qiskit to demonstrate the fundamentals of quantum computing for the Leggee
+                  Elementary Coding Club. It combined programming, computation, and physics, and taught me how to make
+                  an unfamiliar technical idea understandable to students seeing it for the first time.</p>
                 <div class="status"><span class="status-dot live"></span>Completed</div>
               </div>
             </article>

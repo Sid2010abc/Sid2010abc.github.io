@@ -20,7 +20,7 @@
 
   #sidebar{ width:340px; min-width:340px; height:100%; background:linear-gradient(180deg,#0f0c0e,#0a0808);
     border-right:1px solid var(--line); overflow-y:auto; padding:16px 16px 50px 16px; z-index:6; }
-  #sidebar::-webkit-scrollbar{ width:6px; } #sidebar::-webkit-scrollbar-thumb{ background:#2a1f1a; border-radius:3px; }
+  #sidebar::-webkit-scrollbar{ width:6px; } #sidebar::-webkit-scrollbar-thumb{ background:#2a1f1a; border-radius:0; }
 
   .brand{ display:flex; align-items:baseline; gap:8px; }
   .brand .dot{ width:8px; height:8px; border-radius:50%; background:var(--orange); box-shadow:0 0 8px var(--orange); }
@@ -28,7 +28,7 @@
   .brand h1 span{ color:var(--orange); }
   .subtitle{ font-size:11px; color:var(--dim); margin:2px 0 14px 16px; line-height:1.5; }
 
-  .section{ margin-bottom:14px; border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:rgba(255,255,255,0.015); }
+  .section{ margin-bottom:14px; border:1px solid var(--line); border-radius:0; padding:12px 14px; background:rgba(255,255,255,0.015); }
   .section-title{ font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--dim);
     display:flex; align-items:center; gap:8px; margin-bottom:10px; font-weight:700; }
   .section-title::before{ content:''; width:14px; height:1px; background:currentColor; opacity:0.5; }
@@ -36,12 +36,12 @@
   .row{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:9px; }
   .row label{ font-size:11.3px; color:var(--dim); flex:0 0 auto; }
   .row .val{ font-size:10.8px; color:var(--text); min-width:40px; text-align:right; }
-  input[type=range]{ -webkit-appearance:none; flex:1; height:3px; background:#2a2019; border-radius:2px; outline:none; margin:0 8px; }
+  input[type=range]{ -webkit-appearance:none; flex:1; height:3px; background:#2a2019; border-radius:0; outline:none; margin:0 8px; }
   input[type=range]::-webkit-slider-thumb{ -webkit-appearance:none; width:12px; height:12px; border-radius:50%;
     background:var(--orange); cursor:pointer; border:2px solid #0b0a0e; box-shadow:0 0 6px var(--orange-dim); }
-  select{ background:#15100c; border:1px solid var(--line); color:var(--text); font-size:11.5px; padding:7px 8px; border-radius:6px; width:100%; }
+  select{ background:#15100c; border:1px solid var(--line); color:var(--text); font-size:11.5px; padding:7px 8px; border-radius:0; width:100%; }
 
-  button{ font-family:'Inter',sans-serif; font-weight:600; font-size:12px; letter-spacing:0.02em; border-radius:7px;
+  button{ font-family:'Inter',sans-serif; font-weight:600; font-size:12px; letter-spacing:0.02em; border-radius:0;
     border:1px solid var(--line); padding:9px 10px; cursor:pointer; background:#161010; color:var(--text); transition:all .15s ease; }
   button:hover{ border-color:var(--orange-dim); color:#fff; }
   button.primary{ background:linear-gradient(135deg,#ff8a3d,#ff5470); color:#160b06; border:none; }
@@ -52,7 +52,7 @@
   .btn-grid{ display:grid; grid-template-columns:1fr 1fr; gap:6px; } .btn-grid button{ font-size:10.6px; padding:8px 6px; }
 
   .digit-row{ display:grid; grid-template-columns:repeat(5,1fr); gap:6px; margin-bottom:8px; }
-  .digit-btn{ aspect-ratio:1; display:flex; align-items:center; justify-content:center; border-radius:7px;
+  .digit-btn{ aspect-ratio:1; display:flex; align-items:center; justify-content:center; border-radius:0;
     border:1px solid var(--line); background:#130f0d; color:var(--dim); font-family:'Space Mono',monospace; font-size:13px; cursor:pointer; }
   .digit-btn.active{ background:linear-gradient(135deg,#ff8a3d,#ff5470); color:#160b06; border:none; font-weight:700; }
 
@@ -64,28 +64,28 @@
 
   #topbar{ position:absolute; top:14px; left:14px; right:14px; display:flex; align-items:center; gap:10px; z-index:5; pointer-events:none; }
   #topbar > *{ pointer-events:auto; }
-  #topbar .pill{ background:rgba(10,8,8,0.78); backdrop-filter:blur(6px); border:1px solid var(--line); border-radius:9px;
+  #topbar .pill{ background:rgba(10,8,8,0.78); backdrop-filter:blur(6px); border:1px solid var(--line); border-radius:0;
     padding:8px 12px; font-family:'Space Mono',monospace; font-size:11px; display:flex; align-items:center; gap:8px; }
   #predictionBanner{ flex:1; text-align:center; font-family:'Inter',sans-serif; font-size:15px; font-weight:600; color:var(--text);
-    background:rgba(10,8,8,0.82); backdrop-filter:blur(6px); border:1px solid var(--orange-dim); border-radius:9px;
+    background:rgba(10,8,8,0.82); backdrop-filter:blur(6px); border:1px solid var(--orange-dim); border-radius:0;
     padding:9px 16px; transform:scale(1); transition:transform .18s ease, border-color .18s ease; }
   #predictionBanner.pulse{ transform:scale(1.035); border-color:var(--orange); }
   #predictionBanner b{ color:var(--amber); font-size:21px; margin:0 3px; }
 
   #drawPanel{ position:absolute; top:66px; left:14px; width:308px; background:rgba(10,8,8,0.82); backdrop-filter:blur(6px);
-    border:1px solid var(--line); border-radius:12px; padding:14px; z-index:5; }
+    border:1px solid var(--line); border-radius:0; padding:14px; z-index:5; }
   #drawPanel .lab{ font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.1em; color:var(--dim); text-transform:uppercase; margin-bottom:8px; }
   .draw-row{ display:flex; gap:12px; align-items:flex-start; }
-  #padCanvas{ width:190px; height:190px; border-radius:8px; background:#000; cursor:crosshair; touch-action:none;
+  #padCanvas{ width:190px; height:190px; border-radius:0; background:#000; cursor:crosshair; touch-action:none;
     border:1px solid var(--line); }
   #thumbWrap{ display:flex; flex-direction:column; align-items:center; gap:6px; }
-  #thumbCanvas{ width:64px; height:64px; background:#000; border:1px solid var(--line); border-radius:6px; image-rendering:pixelated; }
+  #thumbCanvas{ width:64px; height:64px; background:#000; border:1px solid var(--line); border-radius:0; image-rendering:pixelated; }
   #thumbWrap span{ font-size:9px; color:var(--dim); text-align:center; line-height:1.3; }
   .draw-actions{ display:flex; gap:6px; margin-top:10px; }
   .draw-actions button{ flex:1; font-size:10.5px; padding:7px 6px; }
 
   #hud{ position:absolute; top:66px; right:14px; width:236px; background:rgba(10,8,8,0.82); backdrop-filter:blur(6px);
-    border:1px solid var(--line); border-radius:12px; padding:14px 16px; z-index:5; }
+    border:1px solid var(--line); border-radius:0; padding:14px 16px; z-index:5; }
   #hud .lab{ font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.1em; color:var(--dim); text-transform:uppercase; margin-bottom:8px; }
   #predBig{ font-size:52px; font-weight:700; text-align:center; line-height:1; color:var(--amber); text-shadow:0 0 18px var(--orange-dim); }
   #predConf{ text-align:center; font-family:'Space Mono',monospace; font-size:11px; color:var(--dim); margin-top:2px; margin-bottom:10px; }
@@ -93,13 +93,13 @@
   #hud .stat b{ color:#fff; font-weight:400; }
 
   #lossPanel{ position:absolute; left:14px; right:318px; bottom:14px; height:108px; background:rgba(10,8,8,0.82);
-    backdrop-filter:blur(6px); border:1px solid var(--line); border-radius:10px; overflow:hidden; z-index:5; }
+    backdrop-filter:blur(6px); border:1px solid var(--line); border-radius:0; overflow:hidden; z-index:5; }
   #lossPanel .lab{ position:absolute; top:8px; left:12px; font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.1em; color:var(--dim); text-transform:uppercase; z-index:2; }
   #lossCanvas{ width:100%; height:100%; display:block; }
 
   #logPanel{ position:absolute; right:14px; bottom:14px; width:290px; height:108px; background:rgba(10,8,8,0.82);
-    backdrop-filter:blur(6px); border:1px solid var(--line); border-radius:10px; padding:9px 11px; overflow-y:auto; z-index:5; }
-  #logPanel::-webkit-scrollbar{ width:5px;} #logPanel::-webkit-scrollbar-thumb{ background:#2a1f1a; border-radius:3px; }
+    backdrop-filter:blur(6px); border:1px solid var(--line); border-radius:0; padding:9px 11px; overflow-y:auto; z-index:5; }
+  #logPanel::-webkit-scrollbar{ width:5px;} #logPanel::-webkit-scrollbar-thumb{ background:#2a1f1a; border-radius:0; }
   #logPanel .lab{ font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.1em; color:var(--dim); text-transform:uppercase; margin-bottom:6px; }
   .log-entry{ font-size:10.2px; color:var(--dim); padding:4px 0; border-top:1px solid var(--line); }
   .log-entry:first-child{ border-top:none; }
