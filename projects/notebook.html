@@ -62,6 +62,35 @@
         <div class="wrap">
 
           <div class="log-entry">
+            <div class="log-date mono">DEC 20th, 2026</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag">Update</span></div>
+              <h3>Starting the Roster Generator, Back to Bob</h3>
+              <p>I began work on the math team roster generator, the idea I came up with in October.</p>
+              <p>I also resumed work on Bob. One full arm of servos is now moving. I am waiting on 3D-printed parts from the library before I can go further on the physical build.</p>
+            </div>
+          </div>
+
+          <div class="log-entry">
+            <div class="log-date mono">NOV 20th, 2026</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag">Website</span></div>
+              <h3>Website V4.3 Is In Production</h3>
+              <p>Version 4.3 of this website is now in production.</p>
+            </div>
+          </div>
+
+          <div class="log-entry">
+            <div class="log-date mono">OCT 11th, 2026</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag">Update</span></div>
+              <h3>Busy With Schoolwork</h3>
+              <p>No major changes this month. I have been busy with schoolwork.</p>
+              <p>I did get an idea for a math team roster generator, which I plan to build.</p>
+            </div>
+          </div>
+
+          <div class="log-entry">
             <div class="log-date mono">SEP 13th, 2026</div>
             <div class="log-content">
               <div class="tag-row"><span class="tag">First Ever</span></div>
@@ -80,100 +109,51 @@
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Completed</div>
+            <div class="log-date mono">Started late May 2026 · In progress</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Python · Machine Learning · Financial Data</span></div>
-              <h3>Python AI Stock Analysis and SVR vs. RF Study</h3>
-              <p>I built a machine-learning system that estimates a stock's potential from multiple criteria, then used it to run a controlled comparison of two classical models: Support Vector Regression (SVR) and Random Forest (RF), on volatile, noisy financial data.</p>
-              <p>The hard part was telling signal from noise. Financial data punishes models that fit randomness, so the real question became how each model's behavior changes as noise and volatility rise, not which one scores higher on a single run.</p>
-              <p><strong>Outcome:</strong> Completed the implementation and wrote the paper. It is public on Zenodo and the code is on GitHub. See <a href="research.html">Research</a>. I'd like feedback from anyone willing to read it.</p>
+              <div class="tag-row"><span class="tag copper">KiCad · PCB Design · Electronics</span></div>
+              <h3>Custom PCB Design</h3>
+              <p>I am designing a custom printed circuit board in KiCad, turning a circuit of individual components and connections into a manufacturable board layout, where placement and electrical connections have to be considered together.</p>
+              <p><strong>Current direction:</strong> Continuing the board design and its hardware implementation.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Completed</div>
+            <div class="log-date mono">Started May 2026 · In progress</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Neural Networks · Backpropagation · Machine Learning</span></div>
-              <h3>Synapse Lab</h3>
-              <p>I wrote a neural network from scratch in JavaScript, trained with backpropagation, so I could see exactly what a model does instead of calling a library. You can draw a digit, watch it pass through the layers, and then change the network (hidden layers, neurons, input resolution, training epochs) and retrain.</p>
-              <p>The point was to make cause and effect visible: change the architecture, retrain, and watch the rolling accuracy respond.</p>
-              <p><strong>What I learned:</strong> Network structure and training settings visibly change what a model can learn, which is the intuition behind tuning real models.</p>
+              <div class="tag-row"><span class="tag copper">Python · SQLite · Humanoid Robotics</span></div>
+              <h3>Bob (Basic Operational Biomorph)</h3>
+              <p>Bob is a humanoid platform with an upper torso, two three-degree-of-freedom arms, and a head with a camera, microphone, and speaker. The goal is for Bob to respond conversationally to natural spoken requests.</p>
+              <p>The work is organized into milestones. <strong>M1 (core software)</strong> set the software foundation. <strong>M2 (persistent storage)</strong> added SQLite-backed storage so Bob keeps data across sessions. <strong>M2.5 (hardware integration)</strong> is in progress: connecting the software to the physical robot, including servo control and hardware reliability.</p>
+              <p><strong>Current direction:</strong> Moving from a mostly software platform to reliable physical operation.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Completed</div>
+            <div class="log-date mono">2026</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Algorithms · Graph Search · Experimentation</span></div>
-              <h3>Pathfinder Lab</h3>
-              <p>I built an interactive environment where you draw a map, place a start and a goal, and run six classic search algorithms, including Breadth-First Search, Dijkstra's algorithm, and A*, on the same problem.</p>
-              <p>Running them side by side shows how each strategy explores the space and what that costs, so the differences come from observation rather than just from reading about big-O.</p>
-              <p><strong>Key idea:</strong> Make differences between algorithms observable through direct experiments.</p>
+              <div class="tag-row"><span class="tag copper">Multisim · Circuit Theory</span></div>
+              <h3>Circuit Simulation and Analysis</h3>
+              <p>I explored series, parallel, and combination circuits in Multisim, comparing theoretical analysis with simulated measurements.</p>
+              <p>These experiments set the routine I still follow: build a model, examine its behavior, and revise my understanding based on the results.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Completed</div>
+            <div class="log-date mono">2026</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Numerical Methods · Inverse Kinematics · Convergence</span></div>
-              <h3>IK Lab</h3>
-              <p>I compared four inverse-kinematics solvers (FABRIK, Cyclic Coordinate Descent, Jacobian Transpose, and Jacobian Damped Least Squares) on one task. A draggable target makes all four chase the same point at once, with ghost overlays for their poses and a live tracking-error chart.</p>
-              <p>Treating the solvers as competing methods and graphing their error over time was my first hands-on exercise in judging methods by convergence behavior.</p>
-              <p><strong>Key idea:</strong> Different numerical methods trade speed, stability, and accuracy, and the error plot shows it.</p>
+              <div class="tag-row"><span class="tag copper">Electronics · TTP223 · Soldering</span></div>
+              <h3>Touch-Controlled Soldering Station Light</h3>
+              <p>I built a touch-controlled light for my soldering station using TTP223 capacitive touch sensors. It showed me how a sensor turns a physical interaction into an electrical signal and then into an output.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Completed</div>
+            <div class="log-date mono">2026</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Quantum Computing · Linear Algebra · JavaScript</span></div>
-              <h3>Qubit Lab</h3>
-              <p>I implemented a complex-amplitude quantum-state engine for one to three qubits, with a Bloch sphere you can rotate, H, X, Z, and S gates, and CNOT and Toffoli operations.</p>
-              <p>Entanglement is shown through reduced density matrices: as a qubit becomes entangled, its Bloch vector shrinks toward the center because its individual state is mixed. The picture is computed from the math, not drawn by hand.</p>
-              <p><strong>Key idea:</strong> Complex vectors and matrices describe the whole system, and a single-qubit view loses information.</p>
-            </div>
-          </div>
-
-          <div class="log-entry">
-            <div class="log-date mono">Completed</div>
-            <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Physics · N-Body Simulation · Numerical Modeling</span></div>
-              <h3>Event Horizon Lab</h3>
-              <p>I built a real-time N-body black-hole simulation with Newtonian gravity, gravitational-wave orbital decay, and merger remnants fitted to numerical-relativity results. A ray-marching renderer shows light bending around the black holes.</p>
-              <p>The challenge was combining physical approximations, numerical stability, and real-time rendering in one interactive program.</p>
-              <p><strong>Key idea:</strong> A simulation is only as good as the approximations in it, so I had to decide which ones were acceptable.</p>
-            </div>
-          </div>
-
-          <div class="log-entry">
-            <div class="log-date mono">Completed</div>
-            <div class="log-content">
-              <div class="tag-row"><span class="tag copper">JavaScript · Circuit Simulation · Electrical Engineering</span></div>
-              <h3>Circuit Lab</h3>
-              <p>I built a simulator for series, parallel, and mixed circuits that calculates equivalent resistance, current, voltage, and power dissipation. Bulb brightness comes from the calculated power, and a burnt-out bulb affects a series string and a parallel branch differently, as it should.</p>
-              <p>The key consideration was keeping the visual interface consistent with the mathematical model underneath.</p>
-            </div>
-          </div>
-
-          <div class="log-entry">
-            <div class="log-date mono">Completed</div>
-            <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Python · Qiskit · Quantum Computing</span></div>
-              <h3>Interactive Qiskit Demonstration</h3>
-              <p>I wrote a Python demonstration with Qiskit for the Leggee Elementary Coding Club to introduce quantum computing to students seeing it for the first time.</p>
-              <p>It combined programming, physics, and quantum computation, and it taught me to explain a technical idea at the level of the audience.</p>
-              <p><strong>Outcome:</strong> Used as an educational resource for the club.</p>
-            </div>
-          </div>
-
-          <div class="log-entry">
-            <div class="log-date mono">Completed</div>
-            <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Python · System Monitoring · Interface Design</span></div>
-              <h3>Custom Computer Boot Dashboard</h3>
-              <p>I built a custom start-up dashboard for my computer that shows live system statistics, weather data, a random quote, and generated ASCII art.</p>
-              <p>It was an exercise in pulling data from several sources and presenting it clearly in one interface.</p>
-              <p><strong>Outcome:</strong> A working start-up interface for my own computer.</p>
+              <div class="tag-row"><span class="tag copper">Fabrication · Airflow · Workshop Design</span></div>
+              <h3>DIY Soldering Fume Extractor</h3>
+              <p>I designed and built a fume extractor for my soldering station, treating ventilation as an engineering problem with airflow, filtration, structure, and usability as linked requirements. The design was inspired by factory extraction systems and adapted to a personal workspace.</p>
             </div>
           </div>
 
@@ -199,53 +179,103 @@
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">2026</div>
+            <div class="log-date mono">Completed</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Fabrication · Airflow · Workshop Design</span></div>
-              <h3>DIY Soldering Fume Extractor</h3>
-              <p>I designed and built a fume extractor for my soldering station, treating ventilation as an engineering problem with airflow, filtration, structure, and usability as linked requirements. The design was inspired by factory extraction systems and adapted to a personal workspace.</p>
+              <div class="tag-row"><span class="tag copper">Python · System Monitoring · Interface Design</span></div>
+              <h3>Custom Computer Boot Dashboard</h3>
+              <p>I built a custom start-up dashboard for my computer that shows live system statistics, weather data, a random quote, and generated ASCII art.</p>
+              <p>It was an exercise in pulling data from several sources and presenting it clearly in one interface.</p>
+              <p><strong>Outcome:</strong> A working start-up interface for my own computer.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">2026</div>
+            <div class="log-date mono">Completed</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Electronics · TTP223 · Soldering</span></div>
-              <h3>Touch-Controlled Soldering Station Light</h3>
-              <p>I built a touch-controlled light for my soldering station using TTP223 capacitive touch sensors. It showed me how a sensor turns a physical interaction into an electrical signal and then into an output.</p>
+              <div class="tag-row"><span class="tag copper">Python · Qiskit · Quantum Computing</span></div>
+              <h3>Interactive Qiskit Demonstration</h3>
+              <p>I wrote a Python demonstration with Qiskit for the Leggee Elementary Coding Club to introduce quantum computing to students seeing it for the first time.</p>
+              <p>It combined programming, physics, and quantum computation, and it taught me to explain a technical idea at the level of the audience.</p>
+              <p><strong>Outcome:</strong> Used as an educational resource for the club.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">2026</div>
+            <div class="log-date mono">Completed</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Multisim · Circuit Theory</span></div>
-              <h3>Circuit Simulation and Analysis</h3>
-              <p>I explored series, parallel, and combination circuits in Multisim, comparing theoretical analysis with simulated measurements.</p>
-              <p>These experiments set the routine I still follow: build a model, examine its behavior, and revise my understanding based on the results.</p>
+              <div class="tag-row"><span class="tag copper">JavaScript · Circuit Simulation · Electrical Engineering</span></div>
+              <h3>Circuit Lab</h3>
+              <p>I built a simulator for series, parallel, and mixed circuits that calculates equivalent resistance, current, voltage, and power dissipation. Bulb brightness comes from the calculated power, and a burnt-out bulb affects a series string and a parallel branch differently, as it should.</p>
+              <p>The key consideration was keeping the visual interface consistent with the mathematical model underneath.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Started late May 2026 · In progress</div>
+            <div class="log-date mono">Completed</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">KiCad · PCB Design · Electronics</span></div>
-              <h3>Custom PCB Design</h3>
-              <p>I am designing a custom printed circuit board in KiCad, turning a circuit of individual components and connections into a manufacturable board layout, where placement and electrical connections have to be considered together.</p>
-              <p><strong>Current direction:</strong> Continuing the board design and its hardware implementation.</p>
+              <div class="tag-row"><span class="tag copper">Physics · N-Body Simulation · Numerical Modeling</span></div>
+              <h3>Event Horizon Lab</h3>
+              <p>I built a real-time N-body black-hole simulation with Newtonian gravity, gravitational-wave orbital decay, and merger remnants fitted to numerical-relativity results. A ray-marching renderer shows light bending around the black holes.</p>
+              <p>The challenge was combining physical approximations, numerical stability, and real-time rendering in one interactive program.</p>
+              <p><strong>Key idea:</strong> A simulation is only as good as the approximations in it, so I had to decide which ones were acceptable.</p>
             </div>
           </div>
 
           <div class="log-entry">
-            <div class="log-date mono">Started May 2026 · In progress</div>
+            <div class="log-date mono">Completed</div>
             <div class="log-content">
-              <div class="tag-row"><span class="tag copper">Python · SQLite · Humanoid Robotics</span></div>
-              <h3>Bob (Basic Operational Biomorph)</h3>
-              <p>Bob is a humanoid platform with an upper torso, two three-degree-of-freedom arms, and a head with a camera, microphone, and speaker. The goal is for Bob to respond conversationally to natural spoken requests.</p>
-              <p>The work is organized into milestones. <strong>M1 (core software)</strong> set the software foundation. <strong>M2 (persistent storage)</strong> added SQLite-backed storage so Bob keeps data across sessions. <strong>M2.5 (hardware integration)</strong> is in progress: connecting the software to the physical robot, including servo control and hardware reliability.</p>
-              <p><strong>Current direction:</strong> Moving from a mostly software platform to reliable physical operation.</p>
+              <div class="tag-row"><span class="tag copper">Quantum Computing · Linear Algebra · JavaScript</span></div>
+              <h3>Qubit Lab</h3>
+              <p>I implemented a complex-amplitude quantum-state engine for one to three qubits, with a Bloch sphere you can rotate, H, X, Z, and S gates, and CNOT and Toffoli operations.</p>
+              <p>Entanglement is shown through reduced density matrices: as a qubit becomes entangled, its Bloch vector shrinks toward the center because its individual state is mixed. The picture is computed from the math, not drawn by hand.</p>
+              <p><strong>Key idea:</strong> Complex vectors and matrices describe the whole system, and a single-qubit view loses information.</p>
             </div>
           </div>
+
+          <div class="log-entry">
+            <div class="log-date mono">Completed</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag copper">Numerical Methods · Inverse Kinematics · Convergence</span></div>
+              <h3>IK Lab</h3>
+              <p>I compared four inverse-kinematics solvers (FABRIK, Cyclic Coordinate Descent, Jacobian Transpose, and Jacobian Damped Least Squares) on one task. A draggable target makes all four chase the same point at once, with ghost overlays for their poses and a live tracking-error chart.</p>
+              <p>Treating the solvers as competing methods and graphing their error over time was my first hands-on exercise in judging methods by convergence behavior.</p>
+              <p><strong>Key idea:</strong> Different numerical methods trade speed, stability, and accuracy, and the error plot shows it.</p>
+            </div>
+          </div>
+
+          <div class="log-entry">
+            <div class="log-date mono">Completed</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag copper">Algorithms · Graph Search · Experimentation</span></div>
+              <h3>Pathfinder Lab</h3>
+              <p>I built an interactive environment where you draw a map, place a start and a goal, and run six classic search algorithms, including Breadth-First Search, Dijkstra's algorithm, and A*, on the same problem.</p>
+              <p>Running them side by side shows how each strategy explores the space and what that costs, so the differences come from observation rather than just from reading about big-O.</p>
+              <p><strong>Key idea:</strong> Make differences between algorithms observable through direct experiments.</p>
+            </div>
+          </div>
+
+          <div class="log-entry">
+            <div class="log-date mono">Completed</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag copper">Neural Networks · Backpropagation · Machine Learning</span></div>
+              <h3>Synapse Lab</h3>
+              <p>I wrote a neural network from scratch in JavaScript, trained with backpropagation, so I could see exactly what a model does instead of calling a library. You can draw a digit, watch it pass through the layers, and then change the network (hidden layers, neurons, input resolution, training epochs) and retrain.</p>
+              <p>The point was to make cause and effect visible: change the architecture, retrain, and watch the rolling accuracy respond.</p>
+              <p><strong>What I learned:</strong> Network structure and training settings visibly change what a model can learn, which is the intuition behind tuning real models.</p>
+            </div>
+          </div>
+
+          <div class="log-entry">
+            <div class="log-date mono">Completed</div>
+            <div class="log-content">
+              <div class="tag-row"><span class="tag copper">Python · Machine Learning · Financial Data</span></div>
+              <h3>Python AI Stock Analysis and SVR vs. RF Study</h3>
+              <p>I built a machine-learning system that estimates a stock's potential from multiple criteria, then used it to run a controlled comparison of two classical models: Support Vector Regression (SVR) and Random Forest (RF), on volatile, noisy financial data.</p>
+              <p>The hard part was telling signal from noise. Financial data punishes models that fit randomness, so the real question became how each model's behavior changes as noise and volatility rise, not which one scores higher on a single run.</p>
+              <p><strong>Outcome:</strong> Completed the implementation and wrote the paper. It is public on Zenodo and the code is on GitHub. See <a href="research.html">Research</a>. I'd like feedback from anyone willing to read it.</p>
+            </div>
+          </div>
+
         </div>
       </section>
   </main>
