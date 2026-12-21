@@ -11,7 +11,7 @@
   display:inline-block;
   border:1px solid var(--solder-600);
   background:var(--solder-800);
-  border-radius:10px;
+  border-radius:0;
   padding:34px clamp(20px,4vw,52px);
   position:relative;
 }
@@ -56,7 +56,7 @@
 .card{
   background:var(--solder-800);
   border:1px solid var(--solder-600);
-  border-radius:8px;
+  border-radius:0;
   padding:24px;
   transition:border-color .2s ease, transform .2s ease;
   height:100%;
@@ -99,8 +99,8 @@
 
 .skill-bar-row{ margin-bottom:16px; }
 .skill-bar-row .label-row{ display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.72rem; margin-bottom:6px; color:var(--silk-dim); }
-.skill-bar{ height:6px; border-radius:3px; background:var(--solder-700); overflow:hidden; }
-.skill-bar span{ display:block; height:100%; background:linear-gradient(90deg, var(--copper-dim), var(--copper)); border-radius:3px; }
+.skill-bar{ height:6px; border-radius:0; background:var(--solder-700); overflow:hidden; }
+.skill-bar span{ display:block; height:100%; background:linear-gradient(90deg, var(--copper-dim), var(--copper)); border-radius:0; }
 
 /* -------------------- SPIKE GRAPHIC (About) -------------------- */
 .spike-block{ margin-bottom:8px; }
@@ -163,14 +163,14 @@
 .filter-row{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:36px; }
 .filter-row a{
   font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.04em;
-  padding:8px 14px; border:1px solid var(--solder-600); border-radius:20px; color:var(--silk-dim);
+  padding:8px 14px; border:1px solid var(--solder-600); border-radius:0; color:var(--silk-dim);
 }
 .filter-row a.active, .filter-row a:hover{ border-color:var(--copper); color:var(--copper); }
 
 .project-card{
   background:var(--solder-800);
   border:1px solid var(--solder-600);
-  border-radius:10px;
+  border-radius:0;
   overflow:hidden;
   display:flex;
   flex-direction:column;
@@ -228,7 +228,7 @@
 .field{ margin-bottom:18px; }
 .field label{ display:block; font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--silk-faint); margin-bottom:8px; }
 .field input, .field textarea{
-  width:100%; background:var(--solder-800); border:1px solid var(--solder-600); border-radius:6px;
+  width:100%; background:var(--solder-800); border:1px solid var(--solder-600); border-radius:0;
   padding:12px 14px; color:var(--silk); font-family:var(--font-sans); font-size:0.92rem;
 }
 .field input:focus, .field textarea:focus{ outline:none; border-color:var(--copper); }
