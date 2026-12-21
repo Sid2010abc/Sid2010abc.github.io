@@ -10,6 +10,8 @@ behind every page (see `js/circuit-bg.js`).
 /
 ├── index.html              Home
 ├── about.html               About
+├── academics.html           Academics
+├── beyond-the-build.html    Beyond the Build
 ├── resume.html               Resume
 ├── contact.html               Contact
 ├── projects/
@@ -17,14 +19,18 @@ behind every page (see `js/circuit-bg.js`).
 │   ├── robotics.html          Robotics
 │   ├── simulations.html       Simulations
 │   ├── research.html          Research
-│   └── notebook.html          Notebook (project log)
+│   ├── notebook.html          Notebook (project log)
+│   ├── Simulations/           Standalone lab apps (6 HTML files)
+│   ├── robo_imgs/             Robotics images (add yours)
+│   └── sim_imgs/              Simulation images (add yours)
 ├── css/
 │   ├── style.css             Design system: colors, type, nav, layout
 │   └── pages.css              Page-specific styles
 ├── js/
 │   ├── circuit-bg.js          The animated circuit background
 │   └── main.js                 Mobile nav + active-link highlighting
-└── assets/                    Put images / your resume PDF here
+├── assets/                    Resume PDF
+└── beyond_imgs/               Images for Beyond the Build (add yours)
 ```
 
 ## Things to edit before you publish
@@ -45,9 +51,7 @@ content written to show the layout, not real information:
   new version, and keep the on-page sections in sync with it. Each
   section (Experience, Leadership & Community, Projects, Awards) has a
   `TEMPLATE` comment marking the block to copy for a new entry.
-- **contact.html** — the GitHub/LinkedIn links are still placeholders;
-  swap in your real profile URLs. The form submits via `mailto:` to your
-  email, which opens the visitor's own email client — fine for a
+- **contact.html** — email and GitHub links are real; add LinkedIn if you make one. The form opens Gmail's compose window in a new tab, pre-filled — fine for a
   low-traffic personal site, but if you want submissions to land
   somewhere directly, point the form's `action` at a service like
   Formspree instead. Your phone number from the resume PDF was

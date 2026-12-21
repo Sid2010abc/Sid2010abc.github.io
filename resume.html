@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume — Sidhant Maloo</title>
-    <meta name="description" content="Resume of Sidhant Maloo — computer engineering, robotics, research, and community leadership. Download general, college, job, and research versions.">
+    <meta name="description" content="Resume of Sidhant Maloo — robotics, math, and community leadership.">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/pages.css">
 </head>
@@ -19,7 +19,7 @@
             <div class="wrap">
                 <a href="index.html" class="brand">
                     <span class="chip">SM</span>
-                    <span>Sidhant Maloo<small>Aspiring Engineer</small></span>
+                    <span>Sidhant Maloo<small>Aspiring Data Scientist</small></span>
                 </a>
                 <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
                 <nav class="primary-nav">
@@ -56,8 +56,9 @@
                             <span class="eyebrow">Resume</span>
                             <h1>Sidhant Maloo</h1>
                         </div>
+                        <a href="assets/sidhant-maloo-resume.pdf" class="btn solid" download>Download PDF</a>
                     </div>
-                    <p class="lede">Huntley, IL · Class of 2028 · Last Updated 09/20/26</p>
+                    <p class="lede">Huntley, IL · Class of 2028 · Data science, machine learning &amp; mathematics</p>
                 </div>
             </section>
 
@@ -65,81 +66,72 @@
                 <div class="wrap">
 
                     <div class="resume-block">
-                        <h2><span>See The PDF</span></h2>
-                        <p>Same facts, different emphasis. Pick the one that fits who is reading.</p>
-                        <div class="grid grid-2">
-                            <a href="assets/GeneralResume.pdf" class="card">
-                                <div class="pin-label">01 · <strong>General</strong></div>
-                                <h3>The full record</h3>
-                                <p>Every role, project, and award in one place. Two pages.</p>
-                                <span class="card-link">Download PDF ↓</span>
-                            </a>
-                            <a href="assets/CollegeResume.pdf" class="card">
-                                <div class="pin-label">02 · <strong>College</strong></div>
-                                <h3>Academics, leadership &amp; service</h3>
-                                <p>Built for admissions readers: honors, leadership, and community impact. One page.</p>
-                                <span class="card-link">Download PDF ↓</span>
-                            </a>
-                            <a href="assets/JobResume.pdf" class="card">
-                                <div class="pin-label">03 · <strong>Internship / Job</strong></div>
-                                <h3>Skills, projects &amp; experience</h3>
-                                <p>Built for engineering internships and jobs: what I have built and how I work. One
-                                    page.</p>
-                                <span class="card-link">Download PDF ↓</span>
-                            </a>
-                            <a href="assets/ResearchResume.pdf" class="card">
-                                <div class="pin-label">04 · <strong>Research</strong></div>
-                                <h3>Papers, simulations &amp; coursework</h3>
-                                <p>Built for lab professors: my machine learning paper, computational work, and
-                                    independent study. One page.</p>
-                                <span class="card-link">Download PDF ↓</span>
-                            </a>
+                        <h2><span>Education</span></h2>
+                        <div class="resume-item">
+                            <div class="head-row"><span>Huntley High School</span><span>Huntley, IL</span></div>
+                            <div class="sub">Class of 2028 · GPA 3.97 unweighted, 4.62 weighted · AP Statistics, AP Calculus BC · AP Computer Science A and Principles scores of 5 · MIT OpenCourseWare 18.01 (complete), 18.06 (in progress)</div>
                         </div>
                     </div>
 
                     <div class="resume-block">
-                        <h2><span>Education</span></h2>
+                        <h2><span>Research &amp; Projects</span></h2>
+
                         <div class="resume-item">
-                            <div class="head-row"><span>Huntley High School</span><span>Huntley, IL · Expected May
-                                    2028</span></div>
-                            <div class="sub">Junior · Class of 2028 · GPA 3.97 (Unweighted) / 4.62 (Weighted)</div>
-                            <p><strong>AP Exams:</strong> Computer Science A (5), Computer Science Principles (5),
-                                Precalculus (5), Human Geography (5), U.S. Government &amp; Politics (5), Physics 1 (4).
-                                <br><strong>2026–27 Courses:</strong> AP Calculus BC, Statistics, Economics, English
-                                Language; PLTW Digital Electronics; Honors Chemistry.
-                                <br><strong>Independent Study:</strong> MIT OpenCourseWare 18.01 Single Variable
-                                Calculus (completed) and 18.06 Linear Algebra (in progress). More in
-                                <a href="academics.html">Academics</a>.
+                            <div class="head-row"><span>SVR vs. Random Forest on Volatile, Noisy Stock Data</span><span>Completed</span></div>
+                            <p>Built a machine-learning model that estimates a stock's potential from multiple criteria,
+                                then wrote a research paper comparing Support Vector Regression and Random Forest models
+                                as noise and volatility increase. Paper is public on Zenodo and the code is on GitHub. More in
+                                <a href="projects/research.html">Research</a>.
                             </p>
+                        </div>
+
+                        <div class="resume-item">
+                            <div class="head-row"><span>Synapse Lab: Interactive Neural Network</span><span>Completed</span></div>
+                            <p>Wrote a neural network in plain JavaScript, trained with backpropagation, with an adjustable
+                                architecture and live visualization of a hand-drawn digit moving through the layers. More in
+                                <a href="projects/simulations.html">Simulations</a>.
+                            </p>
+                        </div>
+
+                        <div class="resume-item">
+                            <div class="head-row"><span>Pathfinder Lab and IK Lab: Algorithm Comparisons</span><span>Completed</span></div>
+                            <p>Interactive tools that compare six classic search algorithms and four inverse-kinematics solvers
+                                on the same problem, including a live convergence-error chart.</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <div class="head-row"><span>Humanoid Robot (Bob)</span><span>In progress</span></div>
+                            <p>Python-based humanoid platform with SQLite-backed persistent storage; upper torso with
+                                3-DOF arms and a head with camera, microphone, and speaker. More in
+                                <a href="projects/robotics.html">Robotics</a>.
+                            </p>
+                        </div>
+
+                        <div class="resume-item">
+                            <div class="head-row"><span>Java Minesweeper</span><span>Complete</span></div>
+                            <p>Object-oriented Java implementation of Minesweeper.</p>
                         </div>
                     </div>
 
                     <div class="resume-block">
                         <h2><span>Experience</span></h2>
-                        
-                        <div class="resume-item">
-                            <div class="head-row"><span>HHS Robotics — Effort to Save the Program</span><span>2026 –
-                                    Present</span></div>
-                            <p>After the club lost its head coach and funding for the 2026–27 school year, sent dozens
-                                of emails to administrators and met with the school board to request a coach and
-                                support. Still working to secure a coach and funding so the program can continue.</p>
-                        </div>
 
+                        <!-- TEMPLATE — copy a .resume-item block to add a new role -->
                         <div class="resume-item">
                             <div class="head-row"><span>VEX V5 Robotics State Team — Builder, Designer &amp;
-                                    Programmer</span><span>Aug 2024 – May 2026</span></div>
-                            <p>Programmed autonomous and driver-controlled behavior using GPS, vision, bumper, and color
-                                sensor logic. Contributed to mechanical design and iterative prototyping that improved
-                                robot performance. Helped earn the Think Award for documented engineering design and
-                                analysis.</p>
+                                    Programmer</span><span>Aug 2024 – Present</span></div>
+                            <p>Programmed and tested autonomous and driver-controlled robot functionality using
+                                sensor-based logic with GPS, vision, bumper, and color sensors. Contributed to
+                                mechanical design and iterative prototyping, leading to improved performance.
+                                Helped earn the Think Award through documented engineering design and analysis.</p>
                         </div>
 
                         <div class="resume-item">
-                            <div class="head-row"><span>Code Ninjas — Sensei, Upper Belt Lead</span><span>Apr 2026 –
-                                    Present</span></div>
+                            <div class="head-row"><span>Coding Instructor — Code Ninjas Sensei, Upper Belt
+                                    Lead</span><span>Apr 2026 – Present</span></div>
                             <div class="sub">Algonquin, IL</div>
-                            <p>Supervise and tutor students across a wide age range in software development, including
-                                Unity and Java.</p>
+                            <p>Supervise and tutor students across a wide age range in software skills
+                                focused on Unity, Java, and more.</p>
                         </div>
                     </div>
 
@@ -147,100 +139,59 @@
                         <h2><span>Leadership &amp; Community</span></h2>
 
                         <div class="resume-item">
-                            <div class="head-row"><span>State Math Team (ICTM) — Captain</span><span>Aug 2024 –
-                                    Present</span>
+                            <div class="head-row"><span>State Math Team — Captain</span><span>Aug 2024 – Present</span>
                             </div>
-                            <p>Lead and organize practices for the 6-student state team, mentoring teammates on
-                                problem-solving strategy and competition readiness. Two-time regional champion and state
-                                competitor, recognized by the Illinois House of Representatives and the HHS Breakfast of
-                                Champions.</p>
+                            <p>Led and organized practices for a 6-member state team, mentoring teammates
+                                to strengthen problem-solving strategies and competition readiness.
+                                Earned multiple competition medals, including two-time regional champion.</p>
                         </div>
 
                         <div class="resume-item">
-                            <div class="head-row"><span>North Central District Student Council —
-                                    Treasurer</span><span>Aug 2024 – Present</span></div>
-                            <p>Lead and organize large groups of students from schools across Illinois. NCD is
-                                considered the student council of student councils.</p>
+                            <div class="head-row"><span>North Central District — Treasurer</span><span>Aug 2024 –
+                                    Present</span></div>
+                            <p>Led and organized large groups of students from schools across Illinois —
+                                NCD is considered the student council of student councils in Illinois.</p>
                         </div>
 
                         <div class="resume-item">
                             <div class="head-row"><span>Principal Student Leadership Council — Student
                                     Representative</span><span>Jan 2025 – Present</span></div>
-                            <p>Represent the student body on school policy and initiatives affecting hundreds of
-                                students school-wide.</p>
+                            <p>Represent the student body on school policy and supported initiatives
+                                impacting hundreds of students school-wide.</p>
                         </div>
 
                         <div class="resume-item">
                             <div class="head-row"><span>Student Athletics &amp; Activities Leadership Team — Student
                                     Representative</span><span>Aug 2024 – Present</span></div>
-                            <p>Advocate for the needs of athletics and extracurricular programs in coordination with
-                                administration.</p>
+                            <p>Advocated for the needs of athletics and extracurricular programs in
+                                coordination with administration.</p>
                         </div>
 
                         <div class="resume-item">
                             <div class="head-row"><span>HHS Welcome Party — Event Leader</span><span>Jan 2025 –
                                     Present</span></div>
-                            <p>Organize one-on-one and small-group support for new and transfer students.</p>
+                            <p>Organized and facilitated one-on-one and small-group support for new
+                                and transfer students.</p>
                         </div>
 
                         <div class="resume-item">
                             <div class="head-row"><span>Student Council — Volunteer</span><span>Aug 2024 –
                                     Present</span></div>
-                            <p>Plan and lead school-wide events attended by hundreds of students.</p>
+                            <p>Planned and led large-scale school events attended by hundreds of students.</p>
                         </div>
 
                         <div class="resume-item">
-                            <div class="head-row"><span>Community Volunteer &amp; Club Founder</span><span>Oct 2022 –
-                                    Present</span></div>
+                            <div class="head-row"><span>Community Volunteer</span><span>Oct 2022 – Present</span></div>
                             <div class="sub">Huntley, IL</div>
-                            <p>500+ hours of service supporting the Huntley library and Farmers' Market. Started and
-                                mentor chess and coding clubs for elementary students at local schools and libraries,
-                                and have taught computing and quantum basics at Leggee Elementary.</p>
-                        </div>
-                    </div>
-
-                    <div class="resume-block">
-                        <h2><span>Projects</span></h2>
-                        
-                        <div class="resume-item">
-                            <div class="head-row"><span>SVR vs. Random Forest on Volatile, Noisy Stock Data</span><span>Completed
-                                    2026</span></div>
-                            <p>Built a machine learning model that scores a stock's potential, then wrote a research
-                                paper comparing how Support Vector Regression and Random Forest models hold up as noise
-                                and volatility increase. Posted publicly on Zenodo; not yet peer reviewed. More in
-                                <a href="projects/research.html">Research</a>.
-                            </p>
-                        </div>
-
-                        <div class="resume-item">
-                            <div class="head-row"><span>Humanoid Robot ("Bob")</span><span>May 2026 – Present</span>
-                            </div>
-                            <p>Building an AI-controlled upper torso with two 3-DOF arms and a head with camera,
-                                microphone, and speaker to respond to natural spoken requests. More in
-                                <a href="projects/robotics.html">Robotics</a>.
-                            </p>
-                        </div>
-
-                        <div class="resume-item">
-                            <div class="head-row"><span>Interactive Simulations</span><span>Completed 2026</span></div>
-                            <p>Six simulations spanning quantum computing, black hole dynamics, robot-arm kinematics,
-                                neural networks, pathfinding, and circuit physics. More in
-                                <a href="projects/simulations.html">Simulations</a>.
-                            </p>
-                        </div>
-
-                        <div class="resume-item">
-                            <div class="head-row"><span>Hardware &amp; Electronics</span><span>2020 – 2026</span></div>
-                            <p>Designing a custom PCB in KiCad, and built a Raspberry Pi cyberdeck used to teach
-                                students at Leggee Elementary, along with other workshop and electronics projects. More
-                                in <a href="projects/robotics.html">Robotics</a>.
-                            </p>
+                            <p>Completed 300+ hours of community service supporting the library and
+                                Huntley Farmers' Market. Started and supervise community chess and
+                                coding clubs for elementary students.</p>
                         </div>
                     </div>
 
                     <div class="resume-block">
                         <h2><span>Awards &amp; Recognition</span></h2>
-
+                        <!-- TEMPLATE — add a new <li> for each new award -->
                         <ul style="margin:0; padding-left:1.1em; color:var(--silk-dim); line-height:1.9;">
                             <li>UN Ambassador Award — Inclusive Outreach Programs on the Future of STEM (2026)</li>
                             <li>State Recognized Math Skills — Illinois House of Representatives Honors (2025)</li>
@@ -253,24 +204,19 @@
                         <h2><span>Skills</span></h2>
                         <div class="tag-row">
                             <span class="tag copper">Python</span>
+                            <span class="tag copper">Machine Learning (SVR, Random Forest, Neural Networks)</span>
+                            <span class="tag copper">Statistics</span>
+                            <span class="tag copper">Calculus</span>
                             <span class="tag copper">Java</span>
                             <span class="tag copper">HTML / CSS / JavaScript</span>
-                            <span class="tag copper">Qiskit</span>
-                            <span class="tag copper">Machine Learning</span>
-                            <span class="tag copper">VEX V5</span>
-                            <span class="tag copper">Mechanical Design</span>
-                            <span class="tag copper">Autonomous Systems</span>
-                            <span class="tag copper">PCB Design (KiCad)</span>
-                            <span class="tag copper">Multisim</span>
-                            <span class="tag copper">Raspberry Pi</span>
-                            <span class="tag copper">GPS / Vision / Color Sensors</span>
+                            <span class="tag copper">SQLite</span>
                         </div>
                         <div class="tag-row" style="margin-top:4px;">
+                            <span class="tag">Algorithms</span>
+                            <span class="tag">VEX V5 &amp; Sensor Data</span>
+                            <span class="tag">Technical Writing</span>
                             <span class="tag">Team Leadership</span>
-                            <span class="tag">Public Speaking</span>
                             <span class="tag">Mentoring</span>
-                            <span class="tag">Event Organization</span>
-                            <span class="tag">Algorithmic Thinking</span>
                         </div>
                     </div>
 
