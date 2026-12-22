@@ -63,11 +63,6 @@
         <div class="wrap contact-grid">
 
           <div>
-            <!-- This form opens Gmail's web compose window (in a new tab) instead of the
-                 visitor's default mail app, pre-filled with their name/email/message.
-                 Note: this only auto-fills cleanly if the visitor is signed into a Google
-                 account in that browser tab — otherwise Gmail will ask them to sign in first.
-                 To collect submissions directly instead, swap this for a service like Formspree. -->
             <form id="contact-form">
               <div class="field">
                 <label for="name">Name</label>
@@ -100,7 +95,6 @@
                   <span class="v"><a href="https://github.com/sid2010abc" target="_blank"
                       rel="noopener">github.com/sid2010abc</a></span>
                 </li>
-                <!-- No LinkedIn yet — add a matching <li> above (copy the GitHub one) if he makes one later -->
                 <li>
                   <span class="k">Location</span>
                   <span class="v">Huntley, Illinois</span>
@@ -128,7 +122,6 @@
   <script src="js/circuit-bg.js"></script>
   <script src="js/main.js"></script>
   <script>
-    // Sends the contact form to Gmail's web compose instead of the OS default mail app.
     document.getElementById('contact-form').addEventListener('submit', function (e) {
       e.preventDefault();
       var name = document.getElementById('name').value;
